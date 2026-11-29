@@ -38,7 +38,6 @@
   .site-header { background: #fff; border-bottom: 1px solid var(--line); position: relative; z-index: 2; }
   .header-inner { display: flex; align-items: center; justify-content: space-between; min-height: 4.65rem; gap: 1.5rem; }
   .brand { display: inline-flex; gap: .65rem; align-items: center; color: var(--ink); text-decoration: none; font-size: 1.28rem; font-weight: 750; letter-spacing: -.045em; white-space: nowrap; }
-  .brand img { object-fit: contain; border-radius: .32rem; }
   .desktop-nav { display: flex; gap: clamp(.65rem, 2vw, 1.8rem); border: 1px solid var(--line); border-radius: 999px; padding-inline: 1.15rem; background: #f9fbff; }
   .desktop-nav a, .mobile-nav a { color: var(--ink); text-decoration: none; font-weight: 600; font-size: .94rem; padding-block: .55rem; }
   .desktop-nav a:hover, .mobile-nav a:hover { color: var(--accent-strong); text-decoration: underline; }

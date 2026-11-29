@@ -1,5 +1,4 @@
 import Link from 'next/link'
-import Image from 'next/image'
 import { base, description, nav, policies } from '../lib/site'
 import '../styles/globals.css'
 
@@ -11,7 +10,7 @@ export const metadata = {
 }
 
 function Brand() {
-  return <Link className="brand" href="/"><Image src="/logo.png" width={36} height={36} alt="" />Spanforge</Link>
+  return <Link className="brand" href="/">Spanforge</Link>
 }
 
 function Links({ items }) {
