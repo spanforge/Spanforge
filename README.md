@@ -1,76 +1,28 @@
-# SpanForge
+# Spanforge
 
-**The AI lifecycle platform for enterprise teams.**
+Spanforge is Sriram Advisory’s independent learning, research and advisory hub for AI governance, risk and compliance. The site uses the Next.js App Router and file-based content. Pages, templates, the sitemap and robots metadata are generated at build time.
 
-SpanForge helps enterprise teams get AI to production — and keep it there. Five structured lifecycle phases, 100+ tools and frameworks, the T.R.U.S.T. governance layer, and AgentOBS production observability.
+## Run locally
 
-Live at [getspanforge.com](https://www.getspanforge.com)
-
----
-
-## What this repository is
-
-This is the SpanForge marketing website — a Next.js 14 (App Router) static site deployed on Vercel.
-
-It includes:
-
-- Product and platform pages across five AI lifecycle phases (Discover, Design, Build, Govern, Scale)
-- AgentOBS product pages (standard, SDK, debug, validate)
-- The T.R.U.S.T. governance framework
-- A tools catalog with 100+ tools
-- A blog (content in `content/blog/`)
-- Privacy policy, about, and supporting pages
-
----
-
-## Tech stack
-
-- **Framework**: Next.js 14 (App Router)
-- **Styling**: CSS Modules + global design tokens
-- **Fonts**: Playfair Display, DM Sans, DM Mono via `next/font/google`
-- **Blog**: MDX files parsed with `gray-matter` and rendered with `react-markdown`
-- **Analytics**: Vercel Analytics + Speed Insights, Plausible (privacy-first, cookieless)
-- **Deployment**: Vercel
-
----
-
-## Running locally
-
-```bash
-npm install
-npm run dev
+```sh
+npm ci
+npm run dev -- --hostname localhost --port 3001
 ```
 
-Runs on `http://localhost:3000` by default.
+Open http://localhost:3001. For a production-mode preview, run `npm run build` followed by `npm start -- --hostname localhost --port 3001`.
 
----
+## Maintain content
 
-## Building for production
+- `content/knowledge.js` holds guide copy, review dates, taxonomy and official references.
+- `content/learning.js` holds learning paths, lessons, exercises and references.
+- `content/research.js` holds publications and source notes.
+- `content/resources.js` holds the HTML and CSV content for practitioner templates.
+- `content/site-copy.js` holds service descriptions and policy copy.
 
-```bash
-npm run build
-npm start
-```
+Add only reviewed, published entries to these modules. Keep drafts outside the routing registry. Recheck official sources and applicability on material regulatory changes. Record published corrections on the About page and update the affected item’s review or revision date.
 
----
+## Migration and rollback
 
-## Blog posts
+Existing guide URLs with equivalent replacements redirect to the new Knowledge library. Retired product, order, documentation and book URLs return 404. Legacy PDFs were removed from the public directory pending source and applicability review.
 
-Blog posts live in `content/blog/` as `.mdx` or `.md` files. Required frontmatter:
-
-```yaml
----
-title: "Post title"
-date: "2026-03-28"
-phase: "discover"       # discover | design | build | govern | scale
-excerpt: "One-line summary shown in the post list."
-readingTime: "8 min read"
-author: "SpanForge"
----
-```
-
----
-
-## License
-
-MIT — see [LICENSE](LICENSE)
+The pre-migration source archive provides a local rollback. Extract it into an empty directory, then install its locked dependencies and run its build. Restore the project through the previous hosting revision if a production deployment ever needs rollback.
