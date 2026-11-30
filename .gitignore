@@ -40,6 +40,7 @@ spanforge-ts-migration.md
 STYLE-GUIDE.md
 archanddesign.md
 /Spanforge_Repositioning_Specification_v1.0.md
+/Spanforge_Website_Excellence_Specification_v2.0.md
 
 # Office documents, archives & PDFs (working files, not source)
 *.docx
@@ -242,3 +243,7 @@ dist/
 .vite/
 index.html.bak
 /lib/generated/prisma
+!/lib/site.js
+/test-results/
+/playwright-report/
+/.next-public-check/

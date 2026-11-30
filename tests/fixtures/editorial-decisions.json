@@ -1,0 +1,18 @@
+[
+  {
+    "id": "approval-synthetic-incident",
+    "contentId": "synthetic-incident",
+    "version": "1.0",
+    "reviewer": "Synthetic reviewer",
+    "approvedAt": "2025-01-03",
+    "evidence": "Test-only approval record; no editorial authority."
+  },
+  {
+    "id": "approval-synthetic-risk",
+    "contentId": "synthetic-risk",
+    "version": "1.0",
+    "reviewer": "Synthetic reviewer",
+    "approvedAt": "2025-01-03",
+    "evidence": "Test-only approval record; no editorial authority."
+  }
+]

@@ -9,6 +9,7 @@ export const services = [
 export const policyCopy = {
   '/privacy': [
     ['Browsing and downloads', 'The site has no account registration, analytics scripts or contact form. The hosting provider may retain technical request information, such as IP addresses and browser details, to operate and secure the site. Templates are completed locally.'],
+    ['Bookmarks and learning progress', 'When you save an item or mark a lesson complete, this site stores the selection in your browser. The selections are specific to this browser and site. Clear them from Saved items, reset progress on a course page, or clear this site’s data in your browser.'],
     ['Email correspondence', 'If you email Spanforge, your address and message are used to respond and handle the request. Share only information needed to describe your question. Keep confidential material, personal datasets and credentials out of initial messages.'],
     ['External sources', 'Reference links open third-party services governed by their own privacy practices.'],
     ['Privacy queries', 'Use the contact page to request access, correction or deletion of correspondence, or to ask how your information is handled.'],

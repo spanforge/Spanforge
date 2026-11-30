@@ -59,7 +59,7 @@ export const courses = [
     ],
   },
 ].map(course => ({ ...course, href: '/learn/' + course.slug,
-  lessons: course.lessons.map(([slug, title, body, exercise, sources]) => ({
-    slug, title, body, exercise, example: workedExamples[slug], sources, href: '/learn/' + course.slug + '/' + slug,
+  lessons: course.lessons.map(([slug, title, body, exercise, sources, metadata]) => ({
+    slug, title, body, exercise, example: workedExamples[slug], sources, ...metadata, href: '/learn/' + course.slug + '/' + slug,
   })),
 }))

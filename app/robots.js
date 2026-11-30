@@ -1,4 +1,6 @@
-import { base } from '../lib/site'
+import { base, productionIndex } from '../lib/config'
 export default function robots() {
-  return { rules: { userAgent: '*', allow: '/' }, sitemap: base + '/sitemap.xml' }
+  return productionIndex
+    ? { rules: { userAgent: '*', allow: '/' }, sitemap: base + '/sitemap.xml' }
+    : { rules: { userAgent: '*', allow: '/' } }
 }

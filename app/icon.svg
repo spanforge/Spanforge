@@ -1,5 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
-  <rect width="32" height="32" rx="6" fill="#FFFFFF"/>
-  <text x="50%" y="54%" text-anchor="middle" dominant-baseline="middle"
-    font-family="Georgia, serif" font-size="14" font-weight="900" fill="#1A6FDB">SF</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <rect width="48" height="48" rx="8" fill="#101e30"/>
+  <path d="M9 32h30M12 32v-8l12-10 12 10v8" fill="none" stroke="#f7f6f2" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M15 28h18m-9-5v9" fill="none" stroke="#92d2c8" stroke-width="2.5" stroke-linecap="round"/>
 </svg>

@@ -33,3 +33,5 @@ The site uses the Next.js App Router and React. Pages and CSV downloads are gene
 5. Update the review or revision date when making substantive changes. Record published corrections in the site’s corrections log.
 
 See [LICENSE](LICENSE) for the repository licence.
+
+See the [website handover](docs/website-v2.md) for the design system and template catalogue, and the [final improvements and verification matrix](docs/final-improvements.md) for the current publication workflow and release checks.
