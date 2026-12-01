@@ -51,10 +51,11 @@ test('keyboard navigation, reading, bookmark, lesson and print', async ({ page }
   await expect(page.getByText('Skip to content')).toBeFocused()
   await page.keyboard.press('Enter')
   await expect(page.locator('#main-content')).toBeFocused()
-  const menu = page.locator('.mobile-nav summary')
+  const menu = page.locator('.mobile-nav .menu-button')
   if (await menu.isVisible()) {
     await menu.focus()
     await page.keyboard.press('Enter')
+    await expect(menu).toHaveAttribute('aria-expanded', 'true')
     await expect(page.getByRole('navigation', { name: 'Mobile primary' }).getByRole('link', { name: 'Knowledge' })).toHaveAttribute('aria-current', 'true')
     await page.keyboard.press('Escape')
     await expect(menu).toBeFocused()

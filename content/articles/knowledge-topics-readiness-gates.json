@@ -1,0 +1,41 @@
+{
+  "id": "knowledge-topics-readiness-gates",
+  "slug": "readiness-gates",
+  "route": "/knowledge/topics/readiness-gates",
+  "template": "topic-guide",
+  "title": "Governance readiness decision gates",
+  "summary": "Four decision points where an AI system must show evidence before it moves on, and a named person decides whether it proceeds, proceeds with conditions, holds or stops.",
+  "status": "published",
+  "language": "en",
+  "version": "1.0",
+  "authors": ["Spanforge"],
+  "reviewers": ["Sriram"],
+  "approvalId": "approval-knowledge-topics-readiness-gates-1-0",
+  "reviewedAt": "2026-12-01",
+  "publishedAt": "2026-12-01",
+  "updatedAt": "2026-12-01",
+  "nextReviewAt": null,
+  "legalStatus": "Recommended practice",
+  "jurisdictions": ["International"],
+  "industries": [],
+  "topics": ["AI governance", "AI security", "Agentic AI governance", "AI assurance", "Enterprise governance"],
+  "frameworks": ["NIST AI RMF", "ISO/IEC 42001"],
+  "audiences": ["Leaders", "Practitioners", "Engineers"],
+  "difficulty": "Intermediate",
+  "keywords": ["release gates", "stage gates", "go/no-go", "release approval", "pilot", "rollback", "re-gate triggers", "duty lead", "gate record"],
+  "relatedIds": ["knowledge-topics-trust-method"],
+  "files": [
+    { "name": "readiness-gate-record.csv", "label": "Download the gate record template" }
+  ],
+  "sources": [
+    { "id": "nist-ai-rmf", "title": "NIST AI Risk Management Framework 1.0 (NIST AI 100-1)", "publisher": "NIST", "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf", "locator": "Part 2, Section 5 (AI RMF Core)", "accessedAt": "2026-12-01", "kind": "primary" },
+    { "id": "nist-ai-rmf-core", "title": "NIST AI RMF Core: functions, categories and subcategories", "publisher": "NIST AI Resource Center", "url": "https://airc.nist.gov/airmf-resources/airmf/5-sec-core/", "locator": "GOVERN, MAP, MEASURE and MANAGE subcategories", "accessedAt": "2026-12-01", "kind": "primary" },
+    { "id": "nist-ai-rmf-playbook", "title": "NIST AI RMF Playbook", "publisher": "NIST AI Resource Center", "url": "https://airc.nist.gov/airmf-resources/playbook", "locator": "Suggested actions by subcategory", "accessedAt": "2026-12-01", "kind": "primary" },
+    { "id": "iso-42001", "title": "ISO/IEC 42001:2023 Artificial intelligence management system", "publisher": "ISO", "url": "https://www.iso.org/standard/81230.html", "locator": "Clauses 6–10 and Annex A (public overview)", "accessedAt": "2026-12-01", "kind": "primary" },
+    { "id": "eu-ai-act", "title": "Regulation (EU) 2024/1689, the AI Act", "publisher": "EUR-Lex", "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj", "locator": "Articles 5, 6, 9, 14, 26, 27, 72 and 73; Annex III", "accessedAt": "2026-12-01", "kind": "primary" },
+    { "id": "owasp-agentic", "title": "OWASP Top 10 for Agentic Applications for 2026", "publisher": "OWASP GenAI Security Project", "url": "https://genai.owasp.org/resource/owasp-top-10-for-agentic-applications/", "locator": "ASI01–ASI10", "accessedAt": "2026-12-01", "kind": "primary" }
+  ],
+  "changes": [
+    { "date": "2026-12-01", "version": "1.0", "summary": "First published edition. Full guide: tiers, evidence and criteria for each gate, worked example, framework mapping and gate record template." }
+  ]
+}

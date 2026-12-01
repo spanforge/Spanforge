@@ -247,3 +247,7 @@ index.html.bak
 /test-results/
 /playwright-report/
 /.next-public-check/
+
+# Draft content source documents (kept local)
+/Governance readiness decision gates.docx
+/The T.R.U.S.T. review method.docx

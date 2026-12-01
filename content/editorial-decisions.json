@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "id": "approval-knowledge-topics-readiness-gates-1-0",
+    "contentId": "knowledge-topics-readiness-gates",
+    "version": "1.0",
+    "reviewer": "Sriram",
+    "approvedAt": "2026-12-01",
+    "evidence": "Editorial review and approval of the source document 'Governance readiness decision gates' (v1.0); sources checked 1 Dec 2026."
+  },
+  {
+    "id": "approval-knowledge-topics-trust-method-1-0",
+    "contentId": "knowledge-topics-trust-method",
+    "version": "1.0",
+    "reviewer": "Sriram",
+    "approvedAt": "2026-12-01",
+    "evidence": "Editorial review and approval of the source document 'The T.R.U.S.T. review method' (v1.0); sources checked 30 Nov 2026."
+  }
+]

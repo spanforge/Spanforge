@@ -1,7 +1,6 @@
 const baseline = {
   '/knowledge/regulations': ['eu-ai-act', 'gdpr', 'hipaa', 'india-dpdp'],
   '/knowledge/standards': ['iso-23894', 'iso-42001', 'nist-ai-rmf', 'soc-2'],
-  '/knowledge/topics': ['readiness-gates', 'trust-method'],
   '/learn': ['ai-governance-engineering', 'ai-governance-for-leaders', 'ai-governance-practitioner'],
   '/learn/ai-governance-engineering': ['evaluation', 'monitoring', 'permissions'],
   '/learn/ai-governance-for-leaders': ['accountability', 'decision-brief', 'exposure'],

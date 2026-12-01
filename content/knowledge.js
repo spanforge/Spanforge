@@ -7,9 +7,9 @@ const dpdp = ['Digital Personal Data Protection Act, 2023', 'https://www.indiaco
 const rules = ['MeitY Digital Personal Data Protection Rules, 2025', 'https://www.meity.gov.in/documents/act-and-policies/digital-personal-data-protection-rules-2025-gDOxUjMtQWa?pageTitle=Digital-Personal-Data-Protection-Rules-2025']
 export const topics = ['AI governance', 'AI risk management', 'AI regulation', 'International standards', 'Data governance', 'Responsible AI', 'AI security', 'Agentic AI governance', 'AI assurance', 'Enterprise governance', 'Sector governance', 'Third-party AI risk']
 export const categories = [
-  ['regulations', 'Regulations', 'Scope, applicability and timing for binding requirements.'],
-  ['standards', 'Standards & frameworks', 'Management systems, risk guidance and assurance frameworks.'],
-  ['topics', 'Topics & sectors', 'Practical questions for governance teams.'],
+  ['regulations', 'Regulatory Observatory', 'Scope, applicability and timing for binding requirements.'],
+  ['standards', 'Framework Intelligence', 'Management systems, risk guidance and assurance frameworks.'],
+  ['topics', 'Topics & Sectors','Practical questions for governance teams.'],
   ['glossary', 'Glossary', 'Plain-language definitions for common governance terms.'],
 ]
 export const guides = [
@@ -110,26 +110,7 @@ export const guides = [
       ]],
       ['Limits', 'A SOC 2 report is an attestation, with a defined scope and point in time or period. Use a qualified CPA for formal examination questions.'],
     ], [['AICPA SOC engagements overview', 'https://www.aicpa-cima.com/resources/download/soc-for-service-organizations-engagements-overview'], ['AICPA description criteria', 'https://www.aicpa-cima.com/resources/download/get-description-criteria-for-your-organizations-soc-2-r-report']]],
-  ['readiness-gates', 'Governance readiness decision gates', 'topics', 'International', 'Recommended practice', ['AI governance', 'AI security', 'Agentic AI governance', 'AI assurance', 'Enterprise governance'],
-    'Decide what evidence and authorisation a system needs before it can move to the next stage.',
-    [
-      ['Scope & applicability', 'Use these decision gates when a system first enters review, moves into a pilot, enters production or changes materially. Scale the evidence to the likely impact and level of autonomy.'],
-      ['Recommended practice', 'At intake, record the owner and intended use. Before a pilot, agree evaluation criteria and limits. Before release, record evidence, unresolved risks and the approving role. After release, assign monitoring, incident response and rollback authority.'],
-      ['Practical example', 'For an assistant that can update customer records, restrict the pilot to simulated records and require human approval before any production write. Test that a reviewer can pause use and recover the previous record.'],
-      ['Limits', 'This is a Spanforge educational method informed by NIST AI RMF 1.0. Gate decisions depend on the organisation’s obligations and risk appetite.'],
-    ], [nist, ['OWASP Agentic AI risk guidance', 'https://genai.owasp.org/agentic-applications-2026/asi02-tool-misuse-and-exploitation/']]],
-  ['trust-method', 'The T.R.U.S.T. review method', 'topics', 'International', 'Recommended practice', ['AI governance', 'Responsible AI', 'AI assurance'],
-    'Structure a governance review around affected people, accountability and decision evidence.',
-    [
-      ['Scope & applicability', 'T.R.U.S.T. is a Spanforge discussion method for use-case review. Apply the questions before launch and when a material change affects users, risks or oversight. Record the evidence and the open questions behind each decision.'],
-      ['Transparency', 'What do affected people need to understand about the system’s role, capabilities and limits? Check whether the information is available where decisions occur.'],
-      ['Responsibility', 'Who approves the system, monitors its reliability and owns intervention when it fails? Walk through a decision with the assigned roles.'],
-      ['User rights', 'What notice, review or recourse applies? Verify that the relevant channel works for the people who need it.'],
-      ['Safety and security', 'Which business or technical safeguards address the material failure scenarios? Review permissions and intervention paths and examine evidence from testing.'],
-      ['Traceability', 'Can a reviewer reconstruct the basis for a material decision? Define the records needed and apply appropriate access and retention limits.'],
-      ['Practical example', 'For a support assistant, test whether a customer can reach a person, an authorised reviewer can pause automated replies, and the team can identify which release produced a disputed recommendation.'],
-      ['Limits', 'This method is a starting point for discussion. Use applicable laws, standards, contractual terms and organisational policies to set the actual requirements.'],
-    ], [nist]],
+  // readiness-gates and trust-method are full Markdown guides in content/articles.
 ].map(([slug, title, category, jurisdiction, type, topics, summary, sections, sources]) => ({
   slug, title, category, jurisdiction, type, topics, summary, sections, sources, reviewed, audience: 'Governance and risk teams', level: 'Foundational', href: '/knowledge/' + category + '/' + slug,
 }))
